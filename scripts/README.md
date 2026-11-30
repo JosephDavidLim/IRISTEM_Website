@@ -1,5 +1,23 @@
 # Curriculum pages
 
+Source policy: each lesson must use a resource in `Papers.xlsx`, the Harvard
+C-CHANGE website specifically, or a source with a verified Creative Commons
+license permitting the adaptation. General Harvard pages do not automatically
+qualify. `curriculum-source-audit.csv` records the reviewed source URL, spreadsheet
+rows or license evidence, and review date for every published lesson. The page
+build validates this record; review and update it when changing a source.
+
+The November 2026 source review replaced two general Harvard lessons with
+spreadsheet-based lessons (rows 110 and 102). Their editable text is in
+`lesson-replacements.json`; run `.venv/bin/python scripts/build_replacement_lessons.py`
+to render their PDFs (requires PyMuPDF), then run
+`.venv/bin/python scripts/clean_curriculum_pdfs.py` to remove internal layout
+codes and refresh PDF page/byte metadata before rebuilding the site. Public
+citations identify the original authors and publication; spreadsheet rows are
+internal provenance only. Their SVG card illustrations are original code-created
+artwork. Classroom examples are explicitly distinguished from research results.
+See `curriculum-source-review.md` for the review scope and changes.
+
 Lesson metadata lives in `main/data/curriculums.json`. Rebuild the library and individual lesson pages after editing metadata or the shared HTML shell:
 
 ```sh

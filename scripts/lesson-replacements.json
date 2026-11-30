@@ -1,0 +1,168 @@
+[
+  {
+    "replaces": "connecting-environments-to-human-health-a-research-based-curriculum-module",
+    "slug": "plants-and-climate-testing-the-promise-of-carbon-removal",
+    "title": "Plants and Climate: Testing the Promise of Carbon Removal",
+    "summary": "Can a promising plant-based climate solution work at a useful scale? Using Vickers and Zerbe's research framework, students estimate potential carbon benefits, account for emissions, and test how assumptions change a proposal's results.",
+    "topics": [
+      "Climate science",
+      "Energy & policy"
+    ],
+    "grades": [
+      "9-12"
+    ],
+    "sheetRow": 110,
+    "sourceUrl": "https://academic.oup.com/plphys/article/199/3/kiaf410/8266580?guestAccessKey=",
+    "readingUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12651577/",
+    "citation": "Vickers, Claudia E., and Zerbe, Philipp (2025). Harnessing plant agriculture to mitigate climate change: A framework to evaluate synthetic biology (and other) interventions. Plant Physiology, 199(3), kiaf410. https://doi.org/10.1093/plphys/kiaf410",
+    "license": "Original article: copyright the authors, 2025; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). IRISTEM has simplified the explanation and added an original classroom activity. No source figures are reproduced.",
+    "pages": [
+      {
+        "heading": "Can plants make a measurable difference?",
+        "sections": [
+          [
+            "The research question",
+            "Plants take up carbon, but a climate proposal must do more than grow well in a laboratory. Vickers and Zerbe ask how to identify agricultural interventions that could reduce emissions or store carbon at a meaningful scale. Their paper compares possibilities; it does not report a single experiment proving that one crop will solve climate change."
+          ],
+          [
+            "How the researchers compare ideas",
+            "The authors use Fermi estimates: rough calculations that reveal whether an idea could be large enough to matter. They consider the benefit per hectare, the land area available, deployment over time, and how long carbon remains stored. They also evaluate costs, technical feasibility, performance in fields, and wider social and environmental effects."
+          ],
+          [
+            "What the framework teaches",
+            "A high benefit per hectare does not guarantee a large total benefit. The intervention must work across enough land. A life-cycle assessment checks emissions from the whole process, including inputs and production. Carbon stored temporarily also differs from carbon kept out of the atmosphere for much longer. Estimates help prioritize further research; they are not guaranteed outcomes."
+          ],
+          [
+            "Key terms",
+            "Hectare: an area of 10,000 square meters.\nCarbon sequestration: capturing and storing carbon.\nLife-cycle assessment: examining impacts across a process's stages.\nScalability: the ability to expand an intervention.\nDurability: how long storage lasts."
+          ]
+        ]
+      },
+      {
+        "heading": "Activity: check a climate proposal",
+        "sections": [
+          [
+            "An original IRISTEM classroom model",
+            "Work in pairs with paper and a calculator. All numbers below are invented for practice. They are not measurements or predictions from the paper. Compare annual net benefits; do not treat this exercise as a full life-cycle assessment."
+          ],
+          [
+            "Two hypothetical proposals",
+            "Proposal A: 2 tonnes of CO2 captured per hectare per year across 1,000 hectares. Operating emissions: 500 tonnes of CO2 per year.\n\nProposal B: 1 tonne of CO2 captured per hectare per year across 3,000 hectares. Operating emissions: 1,000 tonnes of CO2 per year.\n\nFor this exercise, assume all captured CO2 stays stored for the year and that operating emissions include all emissions being counted."
+          ],
+          [
+            "Calculate and challenge",
+            "1. Gross annual capture = capture per hectare x hectares.\n2. Annual net benefit = gross capture - operating emissions.\n3. Which proposal has the greater annual net benefit? Which performs better per hectare?\n4. Suppose only half of B's planned land becomes available, while its operating emissions remain unchanged. Recalculate.\n5. List three pieces of evidence you would require before recommending either proposal. Consider land access, food production, costs, and storage time."
+          ],
+          [
+            "Discuss uncertainty",
+            "Would your ranking necessarily hold over 100 years? Explain what additional information you would need. Design one field measurement that could test an assumption, and identify who should help decide whether the project goes ahead."
+          ]
+        ]
+      },
+      {
+        "heading": "Discuss, reflect, and trace the source",
+        "sections": [
+          [
+            "Teacher discussion notes",
+            "A captures 2,000 tonnes and has a net annual benefit of 1,500 tonnes. B captures 3,000 tonnes and has a net benefit of 2,000 tonnes. A performs better per hectare, while B initially has the larger total net benefit. With half its land, B captures 1,500 tonnes and its net benefit falls to 500 tonnes under the stated assumptions.\n\nAccept different research priorities when students justify them. A defensible response distinguishes an arithmetic result from evidence that a real intervention will succeed."
+          ],
+          [
+            "Exit questions",
+            "Why can a small benefit across a large area matter?\nWhat emissions could be missed by looking only at plant growth?\nWhy should the length of carbon storage affect a decision?\nWhat would make you revise your recommendation?"
+          ],
+          [
+            "Source and adaptation",
+            "This lesson adapts the 2025 Plant Physiology paper by Claudia E. Vickers and Philipp Zerbe, cited in full in the references. The numerical activity and teacher notes are original teaching material, not findings reported by the authors."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "replaces": "investigating-climate-health-new-research-on-air-pollution-and-extreme-heat",
+    "slug": "designing-for-informed-consent-lessons-from-browser-privacy",
+    "title": "Designing for Informed Consent: Lessons from Browser Privacy",
+    "summary": "A 2002 Mozilla browser study explored how design can help people understand and control cookies. Students use this historical case to design and test a fictional app permission screen, balancing clarity, choice, and interruptions.",
+    "topics": [
+      "Technology & ethics"
+    ],
+    "grades": [
+      "6-8",
+      "9-12"
+    ],
+    "sheetRow": 102,
+    "sourceUrl": "https://old.vsdesign.org/publications/pdf/friedman_consent_mozilla.pdf",
+    "readingUrl": "https://old.vsdesign.org/publications/pdf/friedman_consent_mozilla.pdf",
+    "citation": "Friedman, Batya, Howe, Daniel C., and Felten, Edward (2002). Informed Consent in the Mozilla Browser: Implementing Value-Sensitive Design. Proceedings of the 35th Annual Hawaii International Conference on System Sciences. Source PDF: https://old.vsdesign.org/publications/pdf/friedman_consent_mozilla.pdf",
+    "license": "The source paper carries an IEEE copyright notice; this lesson does not claim it is Creative Commons. Research is briefly summarized in original wording; classroom scenarios and worksheets are original IRISTEM material. No source screenshots are reproduced.",
+    "pages": [
+      {
+        "heading": "When does a click become an informed choice?",
+        "sections": [
+          [
+            "A historical design study",
+            "In 2002, Friedman, Howe, and Felten investigated cookie controls in Mozilla. They used Value-Sensitive Design to connect privacy and informed consent with working software. The study concerns browsers of that period, not today's browser settings."
+          ],
+          [
+            "Methods and findings",
+            "The team developed and refined prototypes using design goals and usability feedback. Their Cookie-Watcher showed cookie activity without demanding constant attention and offered controls when users needed them. Seven of eight participants said they would use the tested toolset. That small study suggested promise, not proof that the design suited everyone. The researchers planned broader, longer evaluation."
+          ],
+          [
+            "Takeaway",
+            "Information alone is insufficient: people also need understandable choices and usable controls. Repeated interruptions can undermine a design intended to help."
+          ],
+          [
+            "Vocabulary",
+            "Cookie: data a website stores through a browser.\nPrototype: an early design used for testing.\nUsability: how readily people can use a system.\nInformed consent: an agreement based on understanding and choice."
+          ],
+          [
+            "Today's classroom challenge",
+            "Create a permission screen for an imaginary school garden app. This is an original design exercise, not a reconstruction of the researchers' browser experiment. No real personal information or device permissions are needed."
+          ]
+        ]
+      },
+      {
+        "heading": "Activity: design a choice people understand",
+        "sections": [
+          [
+            "Fictional scenario",
+            "Garden Journal lets a student attach a photo of a plant to a class project. The app asks to record a location with the photo. The student should be able to keep a journal without sharing a location. Use paper screens only."
+          ],
+          [
+            "Make two screens",
+            "1. On the first screen, explain what information the app wants, why it wants it, and who will see it.\n2. Give the student a clear way to continue with or without sharing the location.\n3. On the second screen, show how the student could change the decision later.\n4. Mark any words or icons you expect a first-time reader might misunderstand."
+          ],
+          [
+            "Try it with a partner",
+            "Give your partner a fictional task: add a plant photo without sharing a location. Ask them to point to the choices they would make and explain what they expect to happen. Do not coach them during the task. Record only whether the task was completed and which parts of the drawing caused confusion."
+          ],
+          [
+            "Revise and compare",
+            "Exchange roles. Then each designer revises one confusing element and tries the task again. Use a different fictional task, such as changing a previous choice. Discuss whether your revision improved understanding or merely made a button easier to find."
+          ]
+        ]
+      },
+      {
+        "heading": "Evaluate your design and its limits",
+        "sections": [
+          [
+            "Student worksheet",
+            "Our intended choice: ______________________________\nWhat the reader expected: _________________________\nA confusing word or symbol: _______________________\nOur revision: ____________________________________\nEvidence the revision helped: ______________________\nSomething we still do not know: ____________________"
+          ],
+          [
+            "Discussion questions",
+            "Did your partner understand the result of each choice?\nCould a reader refuse without feeling pressured?\nWhere should the app explain how long it keeps information?\nWould someone who reads differently or uses assistive technology need a different design?\nWhat could a test with one classmate fail to reveal?"
+          ],
+          [
+            "Teacher notes",
+            "Assess the explanation and revision process rather than artistic polish. There is no single correct screen. Look for clear consequences, meaningful alternatives, and a workable way to revisit a choice. Separate observed behavior from speculation: a student who finds a button quickly may still misunderstand its effect. A classroom exercise cannot establish how an app would perform for all users."
+          ],
+          [
+            "Source and adaptation",
+            "The research summary draws on the 2002 paper by Batya Friedman, Daniel C. Howe, and Edward Felten, cited in full in the references. The fictional app, testing tasks, discussion prompts, and worksheet were created for this lesson."
+          ]
+        ]
+      }
+    ]
+  }
+]

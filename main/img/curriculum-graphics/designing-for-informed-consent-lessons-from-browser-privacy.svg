@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e5ecef"/>
+  <rect x="100" y="75" width="600" height="350" rx="22" fill="#fff" stroke="#214e58" stroke-width="4"/>
+  <path d="M100 130H700" stroke="#214e58" stroke-width="3"/>
+  <circle cx="130" cy="103" r="7" fill="#c7a65c"/><circle cx="155" cy="103" r="7" fill="#72a992"/><circle cx="180" cy="103" r="7" fill="#7398b1"/>
+  <text x="145" y="190" fill="#214e58" font-family="sans-serif" font-size="30">Your information. Your choice.</text>
+  <text x="145" y="235" fill="#42636a" font-family="sans-serif" font-size="21">What is shared? Why? With whom?</text>
+  <rect x="145" y="280" width="240" height="65" rx="10" fill="#e4f0e9" stroke="#34745a" stroke-width="2"/>
+  <rect x="415" y="280" width="240" height="65" rx="10" fill="#e4f0e9" stroke="#34745a" stroke-width="2"/>
+  <text x="265" y="321" text-anchor="middle" fill="#214e58" font-family="sans-serif" font-size="23">Share location</text>
+  <text x="535" y="321" text-anchor="middle" fill="#214e58" font-family="sans-serif" font-size="23">Keep private</text>
+  <text x="145" y="385" fill="#42636a" font-family="sans-serif" font-size="18">Change your decision later.</text>
+</svg>

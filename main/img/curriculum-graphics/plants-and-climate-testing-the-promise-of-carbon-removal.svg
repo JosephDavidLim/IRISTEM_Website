@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e6eee5"/>
+  <circle cx="625" cy="120" r="72" fill="#e5c675"/>
+  <path d="M0 390Q180 300 400 380T800 340V500H0" fill="#91b49a"/>
+  <path d="M0 430Q240 360 500 430T800 400V500H0" fill="#427d63"/>
+  <path d="M395 370V170" fill="none" stroke="#185544" stroke-width="15"/>
+  <path d="M395 265Q275 275 265 155Q385 150 395 265M395 220Q405 100 525 105Q520 220 395 220" fill="#2d8462"/>
+  <path d="M395 370L335 440M395 370L455 445" stroke="#185544" stroke-width="10"/>
+  <text x="42" y="65" fill="#185544" font-family="sans-serif" font-size="24" letter-spacing="3">PLANTS + CLIMATE</text>
+  <text x="42" y="112" fill="#185544" font-family="sans-serif" font-size="19">How much carbon? How much land?</text>
+</svg>

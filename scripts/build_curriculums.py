@@ -4,6 +4,9 @@ import random
 from html import escape
 from pathlib import Path
 from urllib.parse import urlparse
+from validate_curriculum_sources import validate_sources
+
+validate_sources()
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'main'
@@ -96,7 +99,7 @@ grade_options = ''.join(f'<option value="{key}">{label}</option>' for key, label
 content = f'''<main>
   <header class="page-header editorial-page-header"><div class="container">
     <p class="curriculum-eyebrow">Explore · Learn · Teach</p><h1>Curriculums</h1><div class="editorial-page-rule"></div>
-    <p>Bring climate research into the classroom. Explore {len(ITEMS)} lessons on our planet, our health, and the communities we call home—with a downloadable PDF for every lesson.</p>
+    <p>Bring research into the classroom. Explore {len(ITEMS)} lessons on our planet, our health, technology, and the communities we call home—with a downloadable PDF for every lesson.</p>
     <a class="curriculum-browse-link" href="#curriculum-library">Find your next lesson ↓</a>
   </div></header>
   <section class="curriculum-library container" id="curriculum-library" aria-label="Curriculum library">
@@ -115,5 +118,5 @@ content = f'''<main>
     <nav id="curriculum-pagination" class="curriculum-pagination" aria-label="Curriculum pages" hidden></nav>
   </section>
 </main>'''
-(SITE / 'curriculums.html').write_text(render('Curriculums', f'Explore {len(ITEMS)} climate, health, energy, and community resilience lessons with downloadable PDF curriculums.', content))
+(SITE / 'curriculums.html').write_text(render('Curriculums', f'Explore {len(ITEMS)} climate, health, energy, technology, and community resilience lessons with downloadable PDF curriculums.', content))
 print(f'Built curriculum library and {len(ITEMS)} lesson pages.')
